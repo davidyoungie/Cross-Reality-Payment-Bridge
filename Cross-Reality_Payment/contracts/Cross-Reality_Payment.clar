@@ -174,7 +174,6 @@
     )
   )
 )
-
 ;; Transfer tokens between realities (cross-reality bridge)
 (define-public (cross-reality-transfer 
   (recipient principal) 
