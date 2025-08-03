@@ -156,7 +156,6 @@
     )
   )
 )
-
 ;; Withdraw tokens from a specific reality balance
 (define-public (withdraw-from-reality (reality-id uint) (amount uint))
   (begin
