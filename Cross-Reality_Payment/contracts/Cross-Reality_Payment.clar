@@ -236,7 +236,6 @@
     )
   )
 )
-
 ;; Batch transfer to multiple recipients across realities
 (define-public (batch-cross-reality-transfer 
   (transfers (list 10 { recipient: principal, from-reality: uint, to-reality: uint, amount: uint })))
