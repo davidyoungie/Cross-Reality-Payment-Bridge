@@ -318,7 +318,6 @@
     (ok true)
   )
 )
-
 ;; Emergency functions
 
 (define-public (emergency-withdraw (amount uint))
