@@ -140,7 +140,6 @@
     )
   )
 )
-
 ;; Deposit tokens into a specific reality balance
 (define-public (deposit-to-reality (reality-id uint) (amount uint))
   (begin
